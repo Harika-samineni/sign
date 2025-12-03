@@ -1,5 +1,5 @@
 import os
-os.environ['TF_CPP_MIN_LOG_LEVEL'] = '9' 
+os.environ['TF_CPP_MIN_LOG_LEVEL'] = '3' 
 import ctypes
 import sys
 import cv2
@@ -288,3 +288,4 @@ def LoadingScreen():
 	root.mainloop()
 	
 LoadingScreen()
+
